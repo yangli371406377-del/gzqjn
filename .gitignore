@@ -1,0 +1,10 @@
+*.xlsx
+*.xls
+*.csv
+*.json
+*.pyc
+__pycache__/
+output/
+.agents/
+.codex/
+
